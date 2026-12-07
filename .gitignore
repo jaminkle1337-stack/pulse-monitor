@@ -9,6 +9,13 @@ vendor/
 .tools/
 .tmp/
 
+# Local runtime data (SQLite history, settings, logs)
+data/
+data_*/
+*.db
+*.db-wal
+*.db-shm
+
 # Local launch helpers / shortcuts
 *.lnk
 
